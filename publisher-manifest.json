@@ -1,0 +1,115 @@
+{
+  "version": 2,
+  "template_version": "ba56c49d796df3fbd899",
+  "page_size": 20,
+  "site_id": "7e0a9108a638e85c452dc112",
+  "owner": "nqbpeguetu",
+  "repo": "page-7a7ad911dd6b5b49c95f2300",
+  "title": "V2Club",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "7a7ad911dd6b5b49c95f2300",
+      "a": "V2Club",
+      "b": "clash verge机场推荐",
+      "entity": "V2Club",
+      "brand": "V2Club",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "50fb8a45532011892d7492c56799543fe50c32201935d84cf81725d45ef1cf2f",
+      "content": {
+        "primary_entity": "V2Club",
+        "keyword1": "V2Club",
+        "keyword2": "clash verge机场推荐",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，参考客户端文档导入订阅。",
+          "AI_CLIENTS_TITLE": "客户端选择",
+          "AI_CLOSING_TEXT": "根据设备数量和流量需求选定套餐，按客户端文档完成订阅配置即可开始使用。",
+          "AI_CLOSING_TITLE": "选好套餐即刻配置",
+          "AI_DESCRIPTION": "，V2Club 提供基础版、旗舰版与团队版三档套餐，适合不同设备数量与流量需求的用户。基础版每月 100GB 流量，支持 3 台设备；旗舰版每月 300GB，支持 5 台设备并搭载 IPLC 专线；团队版每月 1000GB，支持 20 台设备，适合多人协作使用。年付方案价格更优惠，可按需选择订阅周期。",
+          "AI_FEATURES_INTRO": "从流量、设备和订阅周期三个角度对比，选出贴合使用场景的版本。",
+          "AI_FEATURES_TITLE": "套餐特点解析",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 流量，支持 3 台设备同时在线，适合个人日常使用。",
+          "AI_FEATURE_TEXT_2": "旗舰版每月 300GB 流量，支持 5 台设备，IPLC 专线优化游戏加速。",
+          "AI_FEATURE_TEXT_3": "团队版每月 1000GB 流量，支持 20 台设备，VIP 专属高带宽节点。",
+          "AI_FEATURE_TITLE_1": "个人轻量",
+          "AI_FEATURE_TITLE_2": "进阶多设备",
+          "AI_FEATURE_TITLE_3": "团队高带宽",
+          "AI_GUIDE_INTRO": "三步完成套餐选择、适配查看与订阅配置。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "V2Club 海外加速器提供多种套餐，覆盖从个人到团队的不同流量与设备需求。订阅后按客户端文档配置，即可在常用设备上使用加速服务。",
+          "AI_HERO_SUBTITLE": "多设备海外加速套餐",
+          "AI_HIGHLIGHT_1": "三档套餐覆盖个人到团队",
+          "AI_HIGHLIGHT_2": "年付方案价格更优惠",
+          "AI_HIGHLIGHT_3": "IPLC 专线游戏加速优化",
+          "AI_PLANS_INTRO": "基础版每月 100GB 流量支持 3 台设备；旗舰版每月 300GB 流量支持 5 台设备并含 IPLC 专线；团队版每月 1000GB 流量支持 20 台设备。年付分别仅需 ¥150、¥350 与 ¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "参照流量与设备数量，在基础版、旗舰版和团队版中选定订阅周期。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端版本，查看适配要求后再进行下一步。",
+          "AI_STEP_TEXT_3": "依所选客户端文档导入订阅，完成配置后即可使用。",
+          "AI_STEP_TITLE_1": "选定套餐",
+          "AI_STEP_TITLE_2": "查看适配",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "V2Club 套餐选择",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "V2Club 基础版能同时几台设备在线？",
+          "AI_FAQ_ANSWER_1": "基础版支持 3 台设备同时在线，适合手机与电脑组合使用。超出设备数时需升级到旗舰版或团队版。",
+          "AI_FAQ_QUESTION_2": "年付比月付便宜多少？",
+          "AI_FAQ_ANSWER_2": "基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850，相当于支付十个月获得十二个月使用时长。",
+          "AI_FAQ_QUESTION_3": "怎么把订阅导入客户端？",
+          "AI_FAQ_ANSWER_3": "在客户端找到订阅或配置导入入口，粘贴订阅链接后保存并更新节点列表，具体位置参考所用客户端文档。",
+          "AI_FAQ_QUESTION_4": "不同系统应该选哪个客户端？",
+          "AI_FAQ_ANSWER_4": "Windows 和 macOS 使用桌面客户端，Android 安装 APK，iOS 从 App Store 获取对应应用，路由器需刷入支持订阅导入的固件。",
+          "AI_FAQ_QUESTION_5": "团队版适合什么场景？",
+          "AI_FAQ_ANSWER_5": "团队版每月 1000GB 流量、支持 20 台设备，并提供 VIP 高带宽节点与定制路由，适合小团队协作与多终端办公。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "file_hashes": {
+    "index.html": "82248e374fbf4fc9625ccd17afd1bf1fe271fb8897f001687be5d9af4cf9bfeb",
+    "sitemap.xml": "b3c0725b15624d99d6a0a1e4a1d969f37487509598f792988a8c5d7ac35f6351",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126"
+  },
+  "revision": "169a48bac7311feb6aff50e9f87ede6474e5703cbb69bee4a5a91bd930c14afa"
+}
